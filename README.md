@@ -12,7 +12,7 @@ These **codelists** are part of DynAIRx Project. DynAIRx has been funded by the 
 Pleaase use this [link](https://www.liverpool.ac.uk/dynairx/) to know more about DynAIRx. 
 
 ## Codelists
-This repository contains codelists (consisting of SNOMEDs) of ~260 coditions. Mappings from SNOMEOs to ReadCode, MedCode or any other codes are avaliable in [DynAIRx framework](https://github.com/DynAIRx/GCAF_DynAIRx). These lists are compiled mainly with baseline codelists eFI, Caliber, and few other project specific codelists. Please find more details in [paper](https://www.medrxiv.org/content/10.1101/2024.09.25.24314215v1).
+This repository contains codelists (consisting of SNOMEDs) of ~260 coditions. Mappings from SNOMEDs to ReadCode, MedCode or any other codes are avaliable in [DynAIRx framework](https://github.com/DynAIRx/GCAF_DynAIRx). These lists are compiled mainly with baseline codelists eFI, Caliber, and few other project specific codelists. Please find more details in [paper](https://www.medrxiv.org/content/10.1101/2024.09.25.24314215v1).
 
 
 ## GCAF_DynAIRx
